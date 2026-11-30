@@ -3,6 +3,8 @@ package com.krishimitra.config;
 import com.krishimitra.security.JwtFilter;
 import com.krishimitra.security.JwtService;
 import com.krishimitra.security.RateLimitFilter;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
@@ -19,12 +21,13 @@ import org.springframework.web.cors.CorsConfiguration;
 import org.springframework.web.cors.CorsConfigurationSource;
 import org.springframework.web.cors.UrlBasedCorsConfigurationSource;
 
-import java.util.Arrays;
+import java.util.ArrayList;
 import java.util.List;
 
 @Configuration
 @EnableWebSecurity
 public class SecurityConfig {
+    private static final Logger log = LoggerFactory.getLogger(SecurityConfig.class);
 
     @Bean
     SecurityFilterChain chain(HttpSecurity http, JwtService jwt,
@@ -49,13 +52,34 @@ public class SecurityConfig {
     @Bean PasswordEncoder passwordEncoder() { return new BCryptPasswordEncoder(); }
 
     @Bean
-    CorsConfigurationSource cors(@Value("${krishi.cors.allowed-origins}") String origins) {
-        CorsConfiguration c = new CorsConfiguration();
-        c.setAllowedOrigins(Arrays.stream(origins.split(",")).map(String::trim).toList());
-        c.setAllowedMethods(List.of("GET", "POST", "PUT", "DELETE", "OPTIONS"));
-        c.setAllowedHeaders(List.of("Authorization", "Content-Type"));
-        UrlBasedCorsConfigurationSource s = new UrlBasedCorsConfigurationSource();
-        s.registerCorsConfiguration("/api/**", c);
-        return s;
+    public CorsConfigurationSource corsConfigurationSource(
+            @Value("${krishi.cors.allowed-origins:}") String origins,
+            @Value("${FRONTEND_URL:}") String frontendUrl) {
+        List<String> allowed = new ArrayList<>();
+        addOrigins(allowed, origins);
+        addOrigins(allowed, frontendUrl);
+        if (allowed.isEmpty()) {
+            allowed.add("http://localhost:5173");
+        }
+        log.info("CORS allowed origins: {}", allowed);
+
+        CorsConfiguration config = new CorsConfiguration();
+        config.setAllowedOrigins(allowed);
+        config.setAllowedMethods(List.of("GET", "POST", "PUT", "DELETE", "OPTIONS"));
+        config.setAllowedHeaders(List.of("*"));
+        config.setAllowCredentials(true);
+        UrlBasedCorsConfigurationSource source = new UrlBasedCorsConfigurationSource();
+        source.registerCorsConfiguration("/**", config);
+        return source;
+    }
+
+    private static void addOrigins(List<String> target, String raw) {
+        if (raw == null || raw.isBlank()) return;
+        for (String part : raw.split(",")) {
+            String clean = part.trim().replaceAll("/+$", "");
+            if (!clean.isEmpty() && !target.contains(clean)) {
+                target.add(clean);
+            }
+        }
     }
 }
