@@ -1,0 +1,56 @@
+server:
+  port: ${PORT:8080}
+spring:
+  application:
+    name: krishi-mitra
+  datasource:
+    url: ${DB_URL:jdbc:mysql://localhost:3306/krishimitra?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&characterEncoding=UTF-8}
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:}
+  jpa:
+    hibernate:
+      ddl-auto: ${DDL_AUTO:update}
+    open-in-view: false
+  servlet:
+    multipart:
+      max-file-size: 8MB
+      max-request-size: 10MB
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+krishi:
+  jwt:
+    secret: ${JWT_SECRET:}          # >= 32 chars. Blank = random secret per start (tokens die on restart)
+    ttl-hours: ${JWT_TTL_HOURS:24}
+  cors:
+    allowed-origins: ${CORS_ORIGINS:http://localhost:5173}
+  rate-limit:
+    per-minute: ${RATE_LIMIT_PER_MINUTE:60}
+  sarvam:
+    base-url: https://api.sarvam.ai
+    api-key: ${SARVAM_API_KEY:}
+    stt-model: ${SARVAM_STT_MODEL:saarika:v2.5}
+    translate-model: ${SARVAM_TRANSLATE_MODEL:mayura:v1}
+    translate-mode: ${SARVAM_TRANSLATE_MODE:modern-colloquial}
+    tts-model: ${SARVAM_TTS_MODEL:bulbul:v3}
+    tts-speaker: ${SARVAM_TTS_SPEAKER:priya}
+  anthropic:
+    base-url: https://api.anthropic.com
+    api-key: ${ANTHROPIC_API_KEY:}
+    model: ${CLAUDE_MODEL:claude-sonnet-5-5}
+  groq:
+    base-url: ${GROQ_BASE_URL:https://api.groq.com/openai}
+    api-key: ${GROQ_API_KEY:}
+    model: ${GROQ_MODEL:openai/gpt-oss-120b}
+    vision-model: ${GROQ_VISION_MODEL:qwen/qwen3.8-27b}
+  datagov:
+    api-key: ${DATAGOV_API_KEY:}
+    agmarknet-resource: ${AGMARKNET_RESOURCE_ID:9ef84268-d588-465a-a308-a864a43d0070}
+  market:
+    allow-mock: ${MARKET_ALLOW_MOCK:true}
+  admin:
+    api-key: ${ADMIN_API_KEY:}       # enables POST /api/knowledge/ingest (send as X-Admin-Key)
+  agents:
+    timeout-seconds: ${AGENT_TIMEOUT_SECONDS:25}

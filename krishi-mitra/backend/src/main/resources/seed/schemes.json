@@ -1,0 +1,34 @@
+[
+ {
+  "name": "PM-KISAN",
+  "description": "Income support of Rs 6,000 per year in three instalments of Rs 2,000, paid directly to eligible landholding farmer families.",
+  "eligibility": "Landholding farmer families, subject to government exclusion rules (e.g. some institutional landholders and higher-income-tax payers). Check current criteria on the official website.",
+  "documents": "Aadhaar, land ownership records, bank account details, mobile number. e-KYC is required.",
+  "applicationProcess": "Register through Farmers Corner on pmkisan.gov.in, at a Common Service Centre, or via the state nodal officer or local agriculture office. Complete e-KYC.",
+  "officialUrl": "https://pmkisan.gov.in"
+ },
+ {
+  "name": "PMFBY (Pradhan Mantri Fasal Bima Yojana)",
+  "description": "Crop insurance against yield loss from drought, flood, pests, diseases and other non-preventable natural risks, with a low fixed premium share for farmers.",
+  "eligibility": "Farmers growing notified crops in notified areas; loanee farmers are usually enrolled via their bank. Check the current season notification.",
+  "documents": "Land records or tenancy proof, bank account details, Aadhaar, sowing declaration.",
+  "applicationProcess": "Enrol before the season cut-off via your bank, a Common Service Centre, an insurance agent or pmfby.gov.in.",
+  "officialUrl": "https://pmfby.gov.in"
+ },
+ {
+  "name": "Kisan Credit Card (KCC)",
+  "description": "Short-term crop and farm credit through banks, with interest subvention available for timely repayment under government schemes.",
+  "eligibility": "Farmers, tenant farmers and sharecroppers as per bank and government norms. Confirm current terms with the bank.",
+  "documents": "Identity proof, land records, passport photographs, bank application form.",
+  "applicationProcess": "Apply at your bank branch or cooperative society.",
+  "officialUrl": "https://www.myscheme.gov.in"
+ },
+ {
+  "name": "Soil Health Card",
+  "description": "Free soil testing and a card showing nutrient status with fertiliser recommendations for your land.",
+  "eligibility": "Farmers across India through state agriculture departments.",
+  "documents": "Basic identity and land details for the sample.",
+  "applicationProcess": "Contact the local agriculture office or Krishi Vigyan Kendra to give a soil sample; see the national portal for your state.",
+  "officialUrl": "https://soilhealth.dac.gov.in"
+ }
+]

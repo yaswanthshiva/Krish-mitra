@@ -1,0 +1,137 @@
+[
+ {
+  "title": "Cotton: yellowing leaves — possible causes",
+  "sourceOrg": "Seed summary (general agronomy; verify against ICAR / state agricultural university / KVK)",
+  "crop": "COTTON",
+  "category": "DISEASE_PEST",
+  "reference": "seed-cotton-yellowing",
+  "sourceUrl": null,
+  "content": "Yellow cotton leaves have several possible causes, and the pattern on the plant helps tell them apart. Nitrogen shortage usually turns the older, lower leaves pale yellow first and fairly evenly. Magnesium or potassium shortage often shows yellowing or reddening between the veins or along the edges of older leaves. Waterlogged or very dry soil stresses roots and can also yellow leaves.\n\nSucking pests such as jassids (leafhoppers) and whiteflies can cause yellowing, curling edges and a sticky honeydew on leaves; look on the underside of young leaves for small insects. Wilt diseases can cause yellowing and drooping of whole plants; cutting the lower stem may show brown streaks inside. Leaf curl virus, spread by whiteflies, causes upward curling, thickened veins and stunted growth.\n\nTo narrow it down, check whether older or younger leaves are affected first, whether the yellowing is patchy or uniform across the field, whether insects are present under the leaves, and whether affected plants have brown streaks in the stem. A soil test and a visit or photo to the local Krishi Vigyan Kendra (KVK) or agriculture officer help confirm the cause."
+ },
+ {
+  "title": "Cotton: water stress and rain management",
+  "sourceOrg": "Seed summary (general agronomy; verify against ICAR / state agricultural university / KVK)",
+  "crop": "COTTON",
+  "category": "MANAGEMENT",
+  "reference": "seed-cotton-water",
+  "sourceUrl": null,
+  "content": "Cotton is sensitive to both waterlogging and drought. Water demand is highest around flowering and boll development, so a long dry spell at those stages can cause flower and boll shedding and leaf yellowing or reddening. Standing water around the roots for more than a day or two can cause yellowing, root problems and wilt.\n\nAfter heavy rain, drain excess water from the field and open furrows where water collects. Avoid walking through wet fields where disease is present, because it spreads on wet soil and tools. If rain has been absent for many days, check soil moisture a hand-depth down before deciding to irrigate, and prefer irrigating at flowering and boll formation rather than all stages equally."
+ },
+ {
+  "title": "Paddy: yellowing and unusual symptoms — possible causes",
+  "sourceOrg": "Seed summary (general agronomy; verify against ICAR / state agricultural university / KVK)",
+  "crop": "PADDY",
+  "category": "DISEASE_PEST",
+  "reference": "seed-paddy-yellowing",
+  "sourceUrl": null,
+  "content": "Paddy leaves can look unusual for several reasons. Nitrogen shortage gives pale yellow-green older leaves and weak tillering. Zinc deficiency, often seen in young transplanted paddy, causes rusty brown spots and patches on leaves and stunted growth. Iron-related problems occur in some soils and cause yellow to orange leaves.\n\nBacterial leaf blight starts as yellowing and drying from the leaf tips and edges, often with wavy margins, and is worse after storms and in fields with heavy nitrogen use. Blast shows spindle-shaped spots with grey centres and brown edges on leaves and sometimes necks of panicles. Brown planthopper can cause round patches of plants to dry and look scorched (hopper burn), with insects at the base of the plants. Tungro virus gives orange-yellow leaves and stunting and is spread by green leafhoppers.\n\nTo narrow it down, look at the shape and colour of spots, whether the damage is in round patches or spread evenly, whether insects are at the base of the plants, and whether the problem began after heavy rain or fertiliser. Photos shown to the KVK or agriculture officer help confirm the cause."
+ },
+ {
+  "title": "Paddy: heavy rainfall and standing water",
+  "sourceOrg": "Seed summary (general agronomy; verify against ICAR / state agricultural university / KVK)",
+  "crop": "PADDY",
+  "category": "MANAGEMENT",
+  "reference": "seed-paddy-rain",
+  "sourceUrl": null,
+  "content": "When heavy rainfall is forecast, drain excess water from paddy fields where the crop is young or submerged for long, and strengthen bunds so that water and nutrients are not lost. Avoid applying nitrogen fertiliser just before heavy rain because much of it can be washed away. Delay pesticide or fungicide sprays until the rain has passed, since rain washes spray off the leaves.\n\nProlonged leaf wetness and humid weather after rain increase the risk of diseases such as bacterial leaf blight and blast, so inspect the crop a few days after the rain. At the heading stage, strong wind and rain can cause lodging; draining the field helps the crop stand."
+ },
+ {
+  "title": "Tomato: leaf and plant problems — possible causes",
+  "sourceOrg": "Seed summary (general agronomy; verify against ICAR / state agricultural university / KVK)",
+  "crop": "TOMATO",
+  "category": "DISEASE_PEST",
+  "reference": "seed-tomato-problems",
+  "sourceUrl": null,
+  "content": "Tomato leaf curling and yellowing with stunted growth can be caused by tomato leaf curl virus, spread by whiteflies. Early blight causes brown spots with ring-like patterns on older leaves. Late blight causes large water-soaked patches that turn dark, mostly in cool, humid weather. Bacterial wilt causes sudden wilting of green plants; a cut stem placed in clear water may release a milky stream. Fruit borer makes holes in fruits.\n\nBlossom end rot gives a dark sunken patch at the bottom of the fruit and is linked to uneven watering and calcium uptake problems. To narrow down the cause, check spot patterns on leaves, whether wilting is sudden or gradual, and whether whiteflies or caterpillars are present."
+ },
+ {
+  "title": "Chilli: leaf and fruit problems — possible causes",
+  "sourceOrg": "Seed summary (general agronomy; verify against ICAR / state agricultural university / KVK)",
+  "crop": "CHILLI",
+  "category": "DISEASE_PEST",
+  "reference": "seed-chilli-problems",
+  "sourceUrl": null,
+  "content": "Chilli leaf curling, upward or downward, with small leaves is often linked to sucking pests such as thrips and mites, or to leaf curl virus spread by whiteflies. Anthracnose causes sunken dark spots on fruits and dieback of twigs, especially in humid weather. Powdery mildew produces a white powdery coating on leaves. Wilting and collapse of plants can come from root and collar rot in waterlogged soils or from wilt diseases.\n\nTo narrow it down, look at the underside of curled leaves for tiny insects, check whether fruit spots are sunken, and note whether wilting started after heavy irrigation or rain."
+ },
+ {
+  "title": "Maize: leaf damage and yellowing — possible causes",
+  "sourceOrg": "Seed summary (general agronomy; verify against ICAR / state agricultural university / KVK)",
+  "crop": "MAIZE",
+  "category": "DISEASE_PEST",
+  "reference": "seed-maize-problems",
+  "sourceUrl": null,
+  "content": "Ragged holes in young maize leaves and sawdust-like droppings in the whorl point to fall armyworm, which feeds inside the whorl. Nitrogen shortage shows as yellowing that starts at the tip of older leaves and moves down the midrib in a V shape. Zinc deficiency causes pale or whitish bands on young leaves. Turcicum leaf blight forms long, grey-green to tan elliptical lesions on leaves, especially in humid weather.\n\nMaize is sensitive to waterlogging, so yellow, stunted plants after heavy rain in low-lying areas may be suffering from root stress. Inspect the whorls for caterpillars, look at the shape of leaf lesions, and check whether yellowing begins on older or younger leaves."
+ },
+ {
+  "title": "Irrigation scheduling principles",
+  "sourceOrg": "Seed summary (general agronomy; verify against ICAR / state agricultural university / KVK)",
+  "crop": "GENERAL",
+  "category": "IRRIGATION",
+  "reference": "seed-irrigation",
+  "sourceUrl": null,
+  "content": "Irrigate according to crop stage and soil moisture rather than a fixed calendar. Most crops are most sensitive to water shortage around flowering and grain or fruit filling. Check soil moisture by feel at root depth; if soil at that depth crumbles and does not hold shape, it is getting dry. Sandy soils dry faster and need more frequent, lighter irrigation than clay soils.\n\nAvoid irrigating just before expected heavy rain. Over-irrigation wastes water and can cause waterlogging, root disease and nutrient loss. For paddy, alternate wetting and drying, where the field is allowed to dry briefly between irrigations at suitable stages, can save water; follow local agricultural university advice on timing."
+ },
+ {
+  "title": "Heavy rainfall: general field precautions",
+  "sourceOrg": "Seed summary (general agronomy; verify against ICAR / state agricultural university / KVK)",
+  "crop": "GENERAL",
+  "category": "WEATHER",
+  "reference": "seed-heavy-rain",
+  "sourceUrl": null,
+  "content": "Before heavy rain, clear drainage channels and make sure water can leave low parts of the field. Postpone fertiliser top-dressing and spraying until after the rain. Harvested produce should be moved to dry, covered storage. After the rain, drain standing water, inspect the crop for disease and pest build-up in humid conditions, and watch for lodging of tall crops. Warnings issued by the India Meteorological Department and the state agriculture department should be followed for official advice."
+ },
+ {
+  "title": "Before spraying any pesticide: safe practice",
+  "sourceOrg": "Seed summary (general agronomy; verify against ICAR / state agricultural university / KVK)",
+  "crop": "GENERAL",
+  "category": "MANAGEMENT",
+  "reference": "seed-spray-safety",
+  "sourceUrl": null,
+  "content": "Do not spray until the problem has been identified, because the wrong product wastes money and can harm the crop and beneficial insects. Ask the local agriculture officer or Krishi Vigyan Kendra to confirm the problem and recommend a registered product. Always follow the label for the product name, dose, waiting period and protective equipment. Do not mix products unless the label or an expert says it is safe. Keep children and animals away and do not spray in strong wind or just before rain."
+ },
+ {
+  "title": "Soil testing and Soil Health Card",
+  "sourceOrg": "Seed summary (general agronomy; verify against ICAR / state agricultural university / KVK)",
+  "crop": "GENERAL",
+  "category": "NUTRIENT",
+  "reference": "seed-soil-testing",
+  "sourceUrl": null,
+  "content": "A soil test shows nutrient status, acidity or salinity and helps decide which nutrients the crop really needs, so fertiliser is not wasted. Yellowing that looks like a nutrient problem should ideally be checked with a soil test and, where needed, a leaf-tissue test. Under the Soil Health Card scheme, state agriculture departments test soil samples and issue a card with nutrient status and fertiliser recommendations for the farmer's land."
+ },
+ {
+  "title": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+  "sourceOrg": "Seed summary of official scheme information (verify on the official website)",
+  "crop": "GENERAL",
+  "category": "SCHEME",
+  "reference": "seed-pmkisan",
+  "sourceUrl": "https://pmkisan.gov.in",
+  "content": "PM-KISAN is a central government income-support scheme for landholding farmer families. It provides Rs 6,000 per year, paid in three equal instalments of Rs 2,000 directly into the farmer's bank account. Eligibility depends on land records and exclusion rules set by the government (for example, certain institutional landholders, higher-income-tax payers and holders of some constitutional posts are excluded).\n\nFarmers can register through the Farmers Corner on the official PM-KISAN website, at Common Service Centres (CSC), or through the state nodal officer or local agriculture office. Commonly needed items are an Aadhaar number, land ownership details, a bank account and an active mobile number. e-KYC is required to continue receiving instalments. Rules, amounts and dates can change, so confirm on pmkisan.gov.in before applying."
+ },
+ {
+  "title": "Pradhan Mantri Fasal Bima Yojana (PMFBY) — crop insurance",
+  "sourceOrg": "Seed summary of official scheme information (verify on the official website)",
+  "crop": "GENERAL",
+  "category": "SCHEME",
+  "reference": "seed-pmfby",
+  "sourceUrl": "https://pmfby.gov.in",
+  "content": "PMFBY provides insurance cover against crop loss from non-preventable natural risks such as drought, flood, hailstorm, pests and diseases. Farmers pay a low fixed share of the premium (commonly 2 percent of the sum insured for kharif food and oilseed crops, 1.5 percent for rabi food and oilseed crops, and 5 percent for annual commercial and horticultural crops), and governments pay the rest.\n\nEnrolment must be completed before a cut-off date for each season. Farmers with crop loans are usually enrolled through their bank; others can enrol through bank branches, Common Service Centres, insurance company agents or the pmfby.gov.in portal. Notified crops, premium rates and dates differ by state and season, so check the current notification for your district."
+ },
+ {
+  "title": "Kisan Credit Card (KCC)",
+  "sourceOrg": "Seed summary of official scheme information (verify on the official website)",
+  "crop": "GENERAL",
+  "category": "SCHEME",
+  "reference": "seed-kcc",
+  "sourceUrl": "https://www.myscheme.gov.in",
+  "content": "The Kisan Credit Card gives farmers access to short-term credit for crop cultivation and related needs through banks and cooperative banks. Government interest subvention schemes can reduce the effective interest rate for farmers who repay on time, up to specified limits. Farmers apply at their bank branch or cooperative society, usually with identity proof, land records and passport photographs. Eligibility, limits and interest terms change, so confirm the current rules with the bank."
+ },
+ {
+  "title": "Soil Health Card scheme",
+  "sourceOrg": "Seed summary of official scheme information (verify on the official website)",
+  "crop": "GENERAL",
+  "category": "SCHEME",
+  "reference": "seed-soil-health-card",
+  "sourceUrl": "https://soilhealth.dac.gov.in",
+  "content": "Under the Soil Health Card scheme, state agriculture departments collect soil samples from farmers' fields, test them, and issue a Soil Health Card showing nutrient status and crop-wise fertiliser recommendations. Farmers can contact the local agriculture office or Krishi Vigyan Kendra to give a soil sample and can check the national soil health portal for details and their state's process."
+ }
+]
